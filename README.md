@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Kaleem Ullah
 
-<!--
-**kaleemullah2k/kaleemullah2k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I turn ideas into things that work.
 
-Here are some ideas to get you started:
+I am an Integrated Marketing Leader, Entrepreneur, and Engineer interested in the intersection of:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Marketing and growth
+Business and entrepreneurship
+Software and technology
+AI and automation
+Product development
+
+I currently lead Integrated Marketing at 724.ONE and am a co-founder of ATYAK, a growing premium fabric business.
+
+My background in Engineering and experience with development allow me to understand both the business and technical sides of building products and businesses.
+
+I believe the best ideas are not just discussed.
+
+They are implemented.
